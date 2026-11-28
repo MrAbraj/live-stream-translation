@@ -1,4 +1,4 @@
-export const DOMAIN = "http://192.168.31.221"
+export const DOMAIN = "" // if running on local use your system IP
 
 export const API_URL = `${DOMAIN}:9997/v3/paths/list`
 
