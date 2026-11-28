@@ -7,7 +7,7 @@
 ## 🚀 Key Features
 
 - **Ultra-Low Latency Streaming**
-  - Achieves ~400ms latency using LL-HLS with CEF-based pixel capture
+  - Achieves ~10sec latency using LL-HLS with CEF-based pixel capture with translated stream!
 - **AI-Powered Screen Share Translation**
   - Real-time translation of screen-shared content into local languages
   - Allows text selection and clickable links from the translated stream
